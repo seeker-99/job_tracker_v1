@@ -148,6 +148,15 @@ sites:
     title_url_param: "position"
     active: true
 
+  - id: aule_space
+    name: "Aule Space"
+    url: "https://aule.space/careers"
+    ats_type: generic
+    job_card_selector: "a[href*='notion.site']"
+    title_selector: "h4"
+    title_attr: "text"
+    active: true
+    
   - id: thales
     name: "Thales"
     url: "https://careers.thalesgroup.com/global/en/search-results?qcountry=India"
