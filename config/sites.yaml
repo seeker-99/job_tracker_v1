@@ -116,6 +116,103 @@ locations:
     - "india"
 
 sites:
+
+  - id: avathon
+    name: "Avathon"
+    url: "https://avathon.com/company/careers/#openings"
+    ats_type: generic
+    job_card_selector: "a[class*='__role']"
+    title_selector: "span[class*='roleTitle']"
+    title_attr: "text"
+    location_selector: "span[class*='roleLocation']"
+    active: true
+
+  - id: uptime_ai
+    name: "Uptime AI"
+    url: "https://jobs.ashbyhq.com/uptimeai"
+    ats_type: ashby
+    job_card_selector: "a[href^='/uptimeai/']"
+    title_selector: "h3.ashby-job-posting-brief-title"
+    title_attr: "text"
+    active: true
+
+  - id: instawork
+    name: "Instawork"
+    url: "https://www.instawork.com/careers#job-listings"
+    ats_type: greenhouse
+    job_card_selector: "a.job-title[href*='greenhouse.io/instawork']"
+    title_attr: "text"
+    active: true
+
+  - id: renault_group
+    name: "Renault Group"
+    url: "https://www.renaultgroup.com/en/careers/our-international-vacancies/?countries=India&cities=&q=&page=1"
+    ats_type: generic
+    job_card_selector: "h3[class*='BlockOffersSectionCard_title']"
+    title_attr: "text"
+    active: true
+
+  - id: roboyo
+    name: "Roboyo"
+    url: "https://job-boards.eu.greenhouse.io/roboyo?offices%5B%5D=4016300101"
+    ats_type: greenhouse
+    job_card_selector: "a[href*='/roboyo/jobs/']"
+    title_selector: "p.body--medium"
+    title_attr: "text"
+    location_selector: "p.body--metadata"
+    active: true
+
+  - id: black_veatch
+    name: "Black & Veatch"
+    url: "https://careers.bv.com/search/?q=&locationsearch=INDIA"
+    ats_type: successfactors
+    job_card_selector: "a.jobTitle-link"
+    title_attr: "text"
+    active: true
+
+  - id: jacobs
+    name: "Jacobs"
+    url: "https://careers.jacobs.com/en_US/careers/SearchJobs/?4182=%5B76403%5D&4182_format=4422&575=%5B6775%2C2719708%2C409655%5D&575_format=1824&listFilterMode=1&jobRecordsPerPage=10&jobOffset=0"
+    ats_type: generic
+    job_card_selector: "a[href*='/JobDetail/']"
+    title_attr: "text"
+    active: true
+
+  - id: meltwater
+    name: "Meltwater"
+    url: "https://meltwatercareers.ttcportals.com/search/jobs/in/country/india"
+    ats_type: generic
+    job_card_selector: "a[href*='ttcportals.com/jobs/']"
+    title_attr: "text"
+    active: true
+
+  - id: ltm
+    name: "LTM"
+    url: "https://ltm.ripplehire.com/candidate/?token=DlQvAUrKQk7eK0ZomKKt&lang=en&source=LINKEDIN&ref=LI02#list"
+    ats_type: ripplehire
+    job_card_selector: "a.job-title"
+    title_attr: "text"
+    active: true
+
+  - id: pokee_ai
+    name: "Pokee AI"
+    url: "https://pokee.ai/careers"
+    ats_type: generic
+    job_card_selector: "a[aria-label^='View details for']"
+    title_selector: "h3"
+    title_attr: "text"
+    active: true
+
+  - id: recrew
+    name: "Recrew"
+    url: "https://talent.recrew.ai/careers/"
+    ats_type: generic
+    job_card_selector: "div.job-card"
+    title_selector: ".job-title"
+    title_attr: "text"
+    location_attr: "data-location"
+    active: true
+    
   - id: pi_website
     name: "Physical Intelligence"
     url: "https://jobs.ashbyhq.com/physicalintelligence"
