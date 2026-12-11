@@ -313,8 +313,12 @@ sites:
     name: "Pixxel"
     url: "https://www.pixxel.space/careers#job-openings"
     ats_type: generic
-    job_card_selector: "span.px-job__title"
-    title_attr: "text"
+    job_card_selector: "button.px-job"
+    title_selector: "span.px-job__title"
+    location_selector: "span.px-chip:nth-child(2)"
+    link_attr: "data-slug"
+    link_template: "https://www.pixxel.space/careers#{}"
+    extra_wait_ms: 6000
     active: true
 
   - id: spirax_group
