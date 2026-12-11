@@ -132,8 +132,11 @@ async def generic_strategy(page: Page, site: dict, defaults: dict) -> list[RawJo
     cards = await target.query_selector_all(card_sel)
     jobs = []
     seen_links = set()
+    link_attr = site.get("link_attr") or defaults.get("link_attr") or "href"
     for card in cards:
-        href = await card.get_attribute("href")
+        href = await card.get_attribute(link_attr)
+        if not href and link_attr != "href":
+            href = await card.get_attribute("href")
         if not href:
             inner = await card.query_selector("a")
             href = await inner.get_attribute("href") if inner else None
