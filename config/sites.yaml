@@ -117,58 +117,13 @@ locations:
 
 sites:
 
-  - id: avathon
-    name: "Avathon"
-    url: "https://avathon.com/company/careers/#openings"
-    ats_type: generic
-    job_card_selector: "a[class*='__role']"
-    title_selector: "span[class*='roleTitle']"
-    title_attr: "text"
-    location_selector: "span[class*='roleLocation']"
-    active: true
-
-  - id: uptime_ai
-    name: "Uptime AI"
-    url: "https://jobs.ashbyhq.com/uptimeai"
-    ats_type: ashby
-    job_card_selector: "a[href^='/uptimeai/']"
-    title_selector: "h3.ashby-job-posting-brief-title"
-    title_attr: "text"
-    active: true
-
-  - id: instawork
-    name: "Instawork"
-    url: "https://www.instawork.com/careers#job-listings"
-    ats_type: greenhouse
-    job_card_selector: "a.job-title[href*='greenhouse.io/instawork']"
-    title_attr: "text"
-    active: true
-
-  - id: renault_group
-    name: "Renault Group"
-    url: "https://www.renaultgroup.com/en/careers/our-international-vacancies/?countries=India&cities=&q=&page=1"
-    ats_type: generic
-    job_card_selector: "h3[class*='BlockOffersSectionCard_title']"
-    title_attr: "text"
-    active: true
-
-  - id: roboyo
-    name: "Roboyo"
-    url: "https://job-boards.eu.greenhouse.io/roboyo?offices%5B%5D=4016300101"
-    ats_type: greenhouse
-    job_card_selector: "a[href*='/roboyo/jobs/']"
-    title_selector: "p.body--medium"
-    title_attr: "text"
-    location_selector: "p.body--metadata"
-    active: true
-
   - id: black_veatch
     name: "Black & Veatch"
     url: "https://careers.bv.com/search/?q=&locationsearch=INDIA"
-    ats_type: successfactors
+    ats_type: generic
     job_card_selector: "a.jobTitle-link"
-    title_attr: "text"
     active: true
+
 
   - id: jacobs
     name: "Jacobs"
@@ -189,9 +144,9 @@ sites:
   - id: ltm
     name: "LTM"
     url: "https://ltm.ripplehire.com/candidate/?token=DlQvAUrKQk7eK0ZomKKt&lang=en&source=LINKEDIN&ref=LI02#list"
-    ats_type: ripplehire
+    ats_type: generic
     job_card_selector: "a.job-title"
-    title_attr: "text"
+    extra_wait_ms: 10000
     active: true
 
   - id: pokee_ai
@@ -208,9 +163,55 @@ sites:
     url: "https://talent.recrew.ai/careers/"
     ats_type: generic
     job_card_selector: "div.job-card"
-    title_selector: ".job-title"
+    title_attr: "data-title"
+    link_attr: "data-detail-url"
+    active: true
+    
+  - id: uptime_ai
+    name: "Uptime AI"
+    url: "https://jobs.ashbyhq.com/uptimeai"
+    ats_type: generic
+    job_card_selector: "a[href^='/uptimeai/']"
+    title_selector: "h3.ashby-job-posting-brief-title"
     title_attr: "text"
-    location_attr: "data-location"
+    active: true
+
+  - id: instawork
+    name: "Instawork"
+    url: "https://www.instawork.com/careers#job-listings"
+    ats_type: greenhouse
+    job_card_selector: "a.job-title[href*='greenhouse.io/instawork']"
+    title_attr: "text"
+    active: true
+
+  - id: renault_group
+    name: "Renault Group"
+    url: "https://www.renaultgroup.com/en/careers/our-international-vacancies/?countries=India&cities=&q=&page=1"
+    ats_type: generic
+    job_card_selector: "div[role='listitem'][class*='BlockOffersSectionCard_component']"
+    title_selector: "h3"
+    link_selector: "a[href*='myworkdayjobs.com']"
+    extra_wait_ms: 6000
+    active: true
+
+  - id: roboyo
+    name: "Roboyo"
+    url: "https://job-boards.eu.greenhouse.io/roboyo?offices%5B%5D=4016300101"
+    ats_type: greenhouse
+    job_card_selector: "a[href*='/roboyo/jobs/']"
+    title_selector: "p.body--medium"
+    title_attr: "text"
+    location_selector: "p.body--metadata"
+    active: true
+ 
+  - id: avathon
+    name: "Avathon"
+    url: "https://avathon.com/company/careers/#openings"
+    ats_type: generic
+    job_card_selector: "a[class*='__role']"
+    title_selector: "span[class*='roleTitle']"
+    title_attr: "text"
+    location_selector: "span[class*='roleLocation']"
     active: true
     
   - id: pi_website
@@ -292,11 +293,11 @@ sites:
 
   - id: protolabs
     name: "Protolabs"
-    url: "https://jobs.lever.co/protolabs/?location=Hyderabad"
-    ats_type: lever
+    url: "https://jobs.lever.co/protolabs/"
+    ats_type: generic
     job_card_selector: "a.posting-title"
     title_selector: "h5[data-qa='posting-name']"
-    title_attr: "text"
+    location_selector: "span.location"
     active: true
 
   - id: smiths_group
@@ -319,10 +320,10 @@ sites:
   - id: spirax_group
     name: "Spirax Group"
     url: "https://sseacademy.csod.com/ux/ats/careersite/2/home?c=sseacademy&lq=India&pl=ChIJkbeSa_BfYzARphNChaFPjNc"
-    ats_type: cornerstone
+    ats_type: generic
     job_card_selector: "a[data-tag='displayJobTitle']"
     title_selector: "p.p-text"
-    title_attr: "text"
+    extra_wait_ms: 15000
     active: true
     
   - id: origami_robotics
@@ -412,15 +413,6 @@ sites:
     job_card_selector: "a.job--table--row"
     title_selector: "span.job--table--title"
     location_selector: "span.job--table--locationItem"
-    active: true
-
-  - id: acron_aviation
-    name: "Acron Aviation"
-    url: "https://jobs.lever.co/acronaviation?location=Bengaluru"
-    ats_type: generic
-    job_card_selector: "a.posting-title"
-    title_selector: "h5"
-    location_selector: "span.sort-by-location"
     active: true
 
   - id: volkswagen_sf
@@ -749,13 +741,13 @@ sites:
 
   - id: vinfast
     name: "VinFast"
-    url: "https://increff.zohorecruit.com/careers"
+    url: "https://vinfast.zohorecruit.com/jobs/Careers"
     ats_type: zoho_recruit
     active: true
 
   - id: increff
     name: "InCreff"
-    url: "https://vinfast.zohorecruit.com/jobs/Careers"
+    url: "https://increff.zohorecruit.com/careers"
     ats_type: zoho_recruit
     active: true
     
