@@ -872,12 +872,12 @@ sites:
     wait_timeout_ms: 60000
     active: true
 
-  - id: michael_page
-    name: "Michael Page India (agency listings)"
-    url: "https://www.michaelpage.co.in/jobs/data/india"
-    ats_type: generic
-    active: true
-    notes: "Recruitment agency aggregator, not a direct employer; results include third-party roles."
+#  - id: michael_page
+#    name: "Michael Page India (agency listings)"
+#    url: "https://www.michaelpage.co.in/jobs/data/india"
+#    ats_type: generic
+#    active: true
+#    notes: "Recruitment agency aggregator, not a direct employer; results include third-party roles."
 
   - id: greenhouse_india_all
     name: "Greenhouse (India, all boards)"
