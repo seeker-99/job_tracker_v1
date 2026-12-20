@@ -370,7 +370,55 @@ sites:
     job_card_selector: "a[data-testid^='joblist-a-job-jobtitle']"
     extra_wait_ms: 8000
     active: true
+    
+  - id: quintessential
+    name: "Quintessential"
+    url: "https://quintessential.keka.com/careers/"
+    ats_type: generic
+    job_card_selector: "a.kh-job-card"
+    title_selector: "h4.kh-job-title"
+    location_selector: "span.kh-font-large"
+    wait_for_selector: "a.kh-job-card"
+    extra_wait_ms: 5000
+    scroll: true
+    active: true
 
+  - id: satsure
+    name: "SatSure"
+    url: "https://satsure.keka.com/careers/"
+    ats_type: generic
+    job_card_selector: "a.kh-job-card"
+    title_selector: "h4.kh-job-title"
+    location_selector: "span.kh-font-large"
+    wait_for_selector: "a.kh-job-card"
+    extra_wait_ms: 5000
+    scroll: true
+    active: true
+
+  - id: techblocks
+    name: "TechBlocks"
+    url: "https://techblocks.keka.com/careers/"
+    ats_type: generic
+    job_card_selector: "a.kh-job-card"
+    title_selector: "h4.kh-job-title"
+    location_selector: "span.kh-font-large"
+    wait_for_selector: "a.kh-job-card"
+    extra_wait_ms: 5000
+    scroll: true
+    active: true
+
+  - id: sigmoid
+    name: "Sigmoid"
+    url: "https://job-boards.greenhouse.io/sigmoid/"
+    ats_type: greenhouse
+    active: true
+
+  - id: oportun
+    name: "Oportun"
+    url: "https://job-boards.greenhouse.io/oportun/"
+    ats_type: greenhouse
+    active: true
+    
   - id: mercedes_benz_2
     name: "Mercedes-Benz (broader categories)"
     url: "https://jobs.mercedes-benz.com/en?en=&PositionLocation.Country=%5B390%5D&JobCategory.Code=%5B46%2C43%2C42%2C38%5D"
@@ -726,6 +774,17 @@ sites:
     ats_type: generic
     active: true
 
+  - id: dassault_systemes
+    name: "Dassault Systèmes"
+    url: "https://www.3ds.com/careers/jobs?woc=%257B%2522country%2522%253A%255B%2522country%252FIndia%2522%255D%257D"
+    ats_type: generic
+    job_card_selector: "a:has(div.job-card-title)"
+    title_selector: "div.job-card-title"
+    wait_for_selector: "div.job-card-title"
+    extra_wait_ms: 8000
+    scroll: true
+    active: true
+    
   - id: skoda_vw
     name: "Skoda-VW India"
     url: "https://skoda-vw.darwinbox.in/ms/candidatev2/main/careers/allJobs"
