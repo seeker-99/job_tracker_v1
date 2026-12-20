@@ -927,8 +927,11 @@ sites:
     name: "GreyOrange"
     url: "https://careers.greyorange.com/greyorange/"
     ats_type: generic
-    extra_wait_ms: 10000
-    wait_timeout_ms: 60000
+    job_card_selector: "mat-card:has(mat-card-title)"
+    title_selector: "mat-card-title"
+    wait_for_selector: "mat-card-title"
+    extra_wait_ms: 8000
+    scroll: true
     active: true
 
 #  - id: michael_page
