@@ -541,6 +541,15 @@ sites:
     location_selector: "div.sd-foundation-body-primary-b0MG4"
     active: true
 
+  - id: tesla_mokahr_ai_hw
+    name: "Tesla (Engg IT Category)"
+    url: "https://hire-r1.mokahr.com/social-recruitment/tesla/100004142#/jobs?zhineng%5B0%5D=100012019"
+    ats_type: generic
+    job_card_selector: "a.link-txmgVOCVz9"
+    title_selector: "span.title-u2qk9xX9Ie"
+    location_selector: "div.sd-foundation-body-primary-b0MG4"
+    active: true
+
   - id: tesla_mokahr_it_ops
     name: "Tesla (IT Operations category)"
     url: "https://hire-r1.mokahr.com/social-recruitment/tesla/100004142#/jobs?zhineng%5B0%5D=100012019"
